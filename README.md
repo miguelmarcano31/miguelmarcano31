@@ -25,26 +25,26 @@ I bridge the gap between **quantitative data analysis, financial modeling, and s
 ## 🚀 Featured Portfolio Projects
 
 ### 📈 Quantitative Finance & Market Risk
-* **[Investment Portfolio Optimization & Quantitative Risk Model](https://github.com/TU-USUARIO/Portfolio-Optimization-Risk-Management)**
-  * **Technologies:** Microsoft Excel
+* **[Investment Portfolio Optimization & Quantitative Risk Model](https://github.com/miguelmarcano31/Portfolio-Optimization-Risk-Management)**
+  * **Tools:** Microsoft Excel
   * **Summary:** Modeled optimal equity portfolios (Markowitz Efficient Frontier, CML) and quantified downside risk using Historical Simulation for Value at Risk (VaR 99%) and Tail VaR (TVaR / Expected Shortfall) across +2,200 daily observations.
 
 * **[Econometric Time Series & VAR Analysis: Palantir Technologies](https://github.com/miguelmarcano31/Palantir-Econometric-Analysis)**
-  * **Technologies:** R, Econometrics, Time-Series Analysis
+  * **Tools:** R, Econometrics, Time-Series Analysis
   * **Summary:** Developed univariate ARIMA volatility models and a Bivariate Vector Autoregression (VAR) framework with NASDAQ index data to evaluate Granger Causality, volatility clustering, and macroeconomic shock responses.
 
 ---
 
 ### 🤖 Applied Data Science & Natural Language Processing
 * **[Multidisciplinary Research: Automated Hate Speech Detection](https://github.com/TU-USUARIO/Hate-Speech-Detection-NLP)**
-  * **Technologies:** Python, Web Scraping, NLP
+  * **Tools:** Python, Web Scraping, NLP
   * **Summary:** End-to-end NLP workflow for extracting, cleaning, and processing unstructured digital text to identify linguistic patterns and measure regulatory and social impact metrics.
 
 ---
 
 ### 🛡️ Data Governance & Strategy
 * **[Enterprise Data Governance Framework](https://github.com/TU-USUARIO/Data-Governance-Framework)**
-  * **Technologies:** Data Architecture, AI Ethics, Compliance
+  * **Tools:** Data Architecture, AI Ethics, Compliance
   * **Summary:** Designed a comprehensive corporate data governance framework focusing on data lineage, quality metrics, regulatory compliance, and ethical guidelines for AI integration.
 
 ---
