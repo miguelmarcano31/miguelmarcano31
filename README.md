@@ -10,7 +10,7 @@
 
 I am a dual-degree student in **Business Analytics and Business Administration** with international academic exposure (Erasmus Exchange at ICHEC Management School in Brussels). 
 
-I bridge the gap between **quantitative data science, financial modeling, time-series econometrics, and strategic corporate decision-making**. My portfolio demonstrates hands-on expertise in building end-to-end analytical solutions—from stochastic risk models and portfolio optimization to natural language processing, relational SQL engineering, and enterprise data governance frameworks. Beyond analytics, I have developed strong executive communication, public speaking, and critical thinking skills through active participation in competitive debate tournaments and university initiatives.
+I bridge the gap between **quantitative data science, financial modeling, time-series econometrics, and strategic corporate decision-making**. My portfolio demonstrates hands-on expertise in building end-to-end analytical solutions—from stochastic risk models and portfolio optimization to natural language processing, relational SQL engineering, and enterprise data governance frameworks.
 
 ---
 
