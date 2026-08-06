@@ -33,6 +33,10 @@ I bridge the gap between **quantitative data analysis, financial modeling, and s
   * **Tools:** R, Econometrics, Time-Series Analysis
   * **Summary:** Developed univariate ARIMA volatility models and a Bivariate Vector Autoregression (VAR) framework with NASDAQ index data to evaluate Granger Causality, volatility clustering, and macroeconomic shock responses.
 
+**[Corporate Financial Planning, Valuation & Monte Carlo Simulation: NutriPet](https://github.com/TU-USUARIO/NutriPet-Corporate-Financial-Model)**
+  * **Technologies:** Microsoft Excel, Corporate Finance, Risk Simulation
+  * **Summary:** Developed a 5-year pro-forma corporate financial model, performed CAPM beta unlevering across industry peers (*General Mills*, *Colgate-Palmolive*), and executed Tornado sensitivity analysis and Monte Carlo simulations for investment NPV risk assessment.
+
 ---
 
 ### 🤖 Applied Data Science & Natural Language Processing
