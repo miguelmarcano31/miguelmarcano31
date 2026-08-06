@@ -27,15 +27,15 @@ I bridge the gap between **quantitative data science, financial modeling, time-s
 
 ### 📈 Quantitative Finance, Econometrics & Corporate Valuation
 
-* **[Investment Portfolio Optimization & Quantitative Risk Model](https://github.com/TU-USUARIO/Portfolio-Optimization-Risk-Management)**
+* **[Investment Portfolio Optimization & Quantitative Risk Model](https://github.com/miguelmarcano31/Portfolio-Optimization-Risk-Management)**
   * **Technologies:** Microsoft Excel
   * **Summary:** Modeled optimal equity portfolios (Markowitz Efficient Frontier, CML) for U.S. Tech leaders (NVIDIA, Amazon, Netflix, Adobe, AMD) and quantified tail risk using Historical Simulation for Value at Risk (VaR 99%) and Expected Shortfall (TVaR) across +2,200 daily observations.
 
-* **[Econometric Time Series & VAR Analysis: Palantir Technologies](https://github.com/TU-USUARIO/Palantir-Econometric-Analysis)**
+* **[Econometric Time Series & VAR Analysis: Palantir Technologies](https://github.com/miguelmarcano31/Palantir-Econometric-Analysis)**
   * **Technologies:** R, Econometrics, Time-Series Analysis
   * **Summary:** Built univariate ARIMA volatility models and a Bivariate Vector Autoregression (VAR) model with NASDAQ index data to evaluate Granger Causality, volatility clustering, and macroeconomic shock responses.
 
-* **[Corporate Financial Planning, Valuation & Monte Carlo Simulation: NutriPet](https://github.com/TU-USUARIO/NutriPet-Corporate-Financial-Model)**
+* **[Corporate Financial Planning, Valuation & Monte Carlo Simulation: NutriPet](https://github.com/miguelmarcano31/NutriPet-Corporate-Financial-Model)**
   * **Technologies:** Microsoft Excel, Corporate Finance, Risk Simulation
   * **Summary:** Developed a 5-year pro-forma corporate financial model, performed CAPM beta unlevering across industry peers (*General Mills*, *Colgate-Palmolive*), and executed Tornado sensitivity analysis and Monte Carlo simulations for investment NPV risk assessment.
 
@@ -43,11 +43,11 @@ I bridge the gap between **quantitative data science, financial modeling, time-s
 
 ### 🤖 Applied Data Science, NLP & Enterprise Strategy
 
-* **[Multidisciplinary Data Science: Social Media Hate Speech Detection, SQL & NLP](https://github.com/TU-USUARIO/Multidisciplinary-SocialMedia-HateSpeech-Detection)**
+* **[Multidisciplinary Data Science: Social Media Hate Speech Detection, SQL & NLP](https://github.com/miguelmarcano31/Multidisciplinary-SocialMedia-HateSpeech-Detection)**
   * **Technologies:** R (Text Mining, Syuzhet), SQL, Inferential Statistics, Apify Web Scraping
   * **Summary:** End-to-end data pipeline analyzing online hate speech patterns across YouTube, TikTok, and X. Combined relational database modeling (SQL), bivariate hypothesis testing ($t$-tests), and NRC sentiment/emotion scoring to measure text polarity and engagement impact.
 
-* **[Enterprise Data Governance Strategy: El Corte Inglés](https://github.com/TU-USUARIO/Enterprise-Data-Governance-Framework)**
+* **[Enterprise Data Governance Strategy: El Corte Inglés](https://github.com/miguelmarcano31/Enterprise-Data-Governance-Framework)**
   * **Technologies:** DAMA-DMBOK Framework, Data Architecture, GDPR & Ethics
   * **Summary:** Formulated a complete data governance strategy for Europe's largest department store group (>80k employees, €15B revenue). Designed a Federated Governance Model, DAMA-DMBOK maturity diagnostic (Level 2/5), composable data architecture (Lakehouse/CDP/PIM), and data monetization roadmap.
 
