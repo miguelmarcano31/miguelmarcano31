@@ -8,50 +8,50 @@
 
 ## 🙋‍♂️ About Me
 
-I am a dual-degree student in **Business Analytics and Business Administration** with an international academic background (Erasmus Exchange at ICHEC Management School in Brussels). 
+I am a dual-degree student in **Business Analytics and Business Administration** with international academic exposure (Erasmus Exchange at ICHEC Management School in Brussels). 
 
-I bridge the gap between **quantitative data analysis, financial modeling, and strategic decision-making**. My main focus lies in quantitative finance, time-series forecasting, market risk management, and applied data science. Beyond academics, I have developed strong executive communication, public speaking, and critical thinking skills through active participation in competitive debate tournaments and university initiatives.
+I bridge the gap between **quantitative data science, financial modeling, time-series econometrics, and strategic corporate decision-making**. My portfolio demonstrates hands-on expertise in building end-to-end analytical solutions—from stochastic risk models and portfolio optimization to natural language processing, relational SQL engineering, and enterprise data governance frameworks. Beyond analytics, I have developed strong executive communication, public speaking, and critical thinking skills through active participation in competitive debate tournaments and university initiatives.
 
 ---
 
 ## 🛠️ Technical Toolkit
 
-- **Data Analytics & Programming:** Python (Pandas, NumPy, Scikit-learn, NLP), R (Tidyverse, Time-Series Analysis), SQL
-- **Financial Modeling & Risk Management:** Microsoft Excel (Markowitz Portfolio Theory, CAPM, Historical VaR/TVaR, CML), Corporate Valuation
-- **Data Governance & BI:** Power BI, Data Quality Frameworks, AI Integration Ethics
+- **Data Science, NLP & Econometrics:** R (Tidyverse, Time-Series Analysis, VAR, ARIMA, Syuzhet, Text Mining), Python, SQL (Data Modeling, Analytical Queries)
+- **Financial Modeling & Corporate Valuation:** Microsoft Excel (Markowitz Portfolio Theory, CAPM Peer Unlevering, Historical VaR/TVaR, Capital Market Line, Pro-Forma Financial Statements)
+- **Quantitative Risk & Simulation:** Monte Carlo Risk Simulations, Sensitivity Analysis (Tornado Plots), Stochastic Risk Assessment
+- **Data Governance & Strategy:** DAMA-DMBOK Maturity Diagnostics, Composable Data Architecture (Lakehouse, CDP, PIM), GDPR Compliance & Data Ethics
 
 ---
 
 ## 🚀 Featured Portfolio Projects
 
-### 📈 Quantitative Finance & Market Risk
-* **[Investment Portfolio Optimization & Quantitative Risk Model](https://github.com/miguelmarcano31/Portfolio-Optimization-Risk-Management)**
-  * **Tools:** Microsoft Excel
-  * **Summary:** Modeled optimal equity portfolios (Markowitz Efficient Frontier, CML) and quantified downside risk using Historical Simulation for Value at Risk (VaR 99%) and Tail VaR (TVaR / Expected Shortfall) across +2,200 daily observations.
+### 📈 Quantitative Finance, Econometrics & Corporate Valuation
 
-* **[Econometric Time Series & VAR Analysis: Palantir Technologies](https://github.com/miguelmarcano31/Palantir-Econometric-Analysis)**
-  * **Tools:** R, Econometrics, Time-Series Analysis
-  * **Summary:** Developed univariate ARIMA volatility models and a Bivariate Vector Autoregression (VAR) framework with NASDAQ index data to evaluate Granger Causality, volatility clustering, and macroeconomic shock responses.
+* **[Investment Portfolio Optimization & Quantitative Risk Model](https://github.com/TU-USUARIO/Portfolio-Optimization-Risk-Management)**
+  * **Technologies:** Microsoft Excel
+  * **Summary:** Modeled optimal equity portfolios (Markowitz Efficient Frontier, CML) for U.S. Tech leaders (NVIDIA, Amazon, Netflix, Adobe, AMD) and quantified tail risk using Historical Simulation for Value at Risk (VaR 99%) and Expected Shortfall (TVaR) across +2,200 daily observations.
 
-**[Corporate Financial Planning, Valuation & Monte Carlo Simulation: NutriPet](https://github.com/TU-USUARIO/NutriPet-Corporate-Financial-Model)**
+* **[Econometric Time Series & VAR Analysis: Palantir Technologies](https://github.com/TU-USUARIO/Palantir-Econometric-Analysis)**
+  * **Technologies:** R, Econometrics, Time-Series Analysis
+  * **Summary:** Built univariate ARIMA volatility models and a Bivariate Vector Autoregression (VAR) model with NASDAQ index data to evaluate Granger Causality, volatility clustering, and macroeconomic shock responses.
+
+* **[Corporate Financial Planning, Valuation & Monte Carlo Simulation: NutriPet](https://github.com/TU-USUARIO/NutriPet-Corporate-Financial-Model)**
   * **Technologies:** Microsoft Excel, Corporate Finance, Risk Simulation
   * **Summary:** Developed a 5-year pro-forma corporate financial model, performed CAPM beta unlevering across industry peers (*General Mills*, *Colgate-Palmolive*), and executed Tornado sensitivity analysis and Monte Carlo simulations for investment NPV risk assessment.
 
 ---
 
-### 🤖 Applied Data Science & Natural Language Processing
-* **[Multidisciplinary Research: Automated Hate Speech Detection](https://github.com/TU-USUARIO/Hate-Speech-Detection-NLP)**
-  * **Tools:** Python, Web Scraping, NLP
-  * **Summary:** End-to-end NLP workflow for extracting, cleaning, and processing unstructured digital text to identify linguistic patterns and measure regulatory and social impact metrics.
+### 🤖 Applied Data Science, NLP & Enterprise Strategy
 
----
+* **[Multidisciplinary Data Science: Social Media Hate Speech Detection, SQL & NLP](https://github.com/TU-USUARIO/Multidisciplinary-SocialMedia-HateSpeech-Detection)**
+  * **Technologies:** R (Text Mining, Syuzhet), SQL, Inferential Statistics, Apify Web Scraping
+  * **Summary:** End-to-end data pipeline analyzing online hate speech patterns across YouTube, TikTok, and X. Combined relational database modeling (SQL), bivariate hypothesis testing ($t$-tests), and NRC sentiment/emotion scoring to measure text polarity and engagement impact.
 
-### 🛡️ Data Governance & Strategy
-* **[Enterprise Data Governance Framework](https://github.com/TU-USUARIO/Data-Governance-Framework)**
-  * **Tools:** Data Architecture, AI Ethics, Compliance
-  * **Summary:** Designed a comprehensive corporate data governance framework focusing on data lineage, quality metrics, regulatory compliance, and ethical guidelines for AI integration.
+* **[Enterprise Data Governance Strategy: El Corte Inglés](https://github.com/TU-USUARIO/Enterprise-Data-Governance-Framework)**
+  * **Technologies:** DAMA-DMBOK Framework, Data Architecture, GDPR & Ethics
+  * **Summary:** Formulated a complete data governance strategy for Europe's largest department store group (>80k employees, €15B revenue). Designed a Federated Governance Model, DAMA-DMBOK maturity diagnostic (Level 2/5), composable data architecture (Lakehouse/CDP/PIM), and data monetization roadmap.
 
 ---
 
 ## 💬 Let's Connect!
-Feel free to explore my repositories or reach out directly on [LinkedIn](https://www.linkedin.com/in/tu-perfil) for opportunities in data analytics, quantitative finance, or consulting!
+Feel free to explore my repositories or reach out directly on [LinkedIn](https://www.linkedin.com/in/tu-perfil) for opportunities in data analytics, quantitative finance, or corporate strategy!
