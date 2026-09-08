@@ -2,7 +2,7 @@
 **Business Analytics & Business Administration Student | Quantitative Finance & Data Science Enthusiast**
 
 📍 Based in Madrid, Spain  
-🔗 [LinkedIn Profile](https://www.linkedin.com/in/miguelmarcano-in/) | ✉️ [Email Me](miguelmarcano2005@gmail.com)
+🔗 [LinkedIn Profile](https://www.linkedin.com/in/miguelmarcano-in/) | ✉️ miguelmarcano2005@gmail.com
 
 ---
 
