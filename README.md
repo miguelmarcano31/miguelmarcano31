@@ -54,4 +54,4 @@ I bridge the gap between **quantitative data science, financial modeling, time-s
 ---
 
 ## 💬 Let's Connect!
-Feel free to explore my repositories or reach out directly on [LinkedIn](https://www.linkedin.com/in/tu-perfil) for opportunities in data analytics, quantitative finance, or corporate strategy!
+Feel free to explore my repositories or reach out directly on [LinkedIn](https://www.linkedin.com/in/miguelmarcano-in/) for opportunities in data analytics/data sciencie, quantitative finance, consulting or corporate strategy!
